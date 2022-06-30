@@ -19,7 +19,8 @@ https://www.aliexpress.com/item/32641758432.html?spm=a2g0o.order_list.0.0.354418
 TZT TLP281 4 CH 4-Channel Opto-isolator IC Module For Arduino Expansion Board High And Low Level Optocoupler Isolation 4 Channel
 https://www.aliexpress.com/item/32951648130.html?spm=a2g0o.order_list.0.0.354418029ptywh
 
-- installed tendon slack sensors; but stronger springs probably needed
+- installed tendon slack sensors; but stronger springs probably needed:
+
 https://www.instagram.com/p/CfT1iZyv8hZ/
 https://www.instagram.com/p/CfW8Df5PNQN/
 
