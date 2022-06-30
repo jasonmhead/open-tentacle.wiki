@@ -20,8 +20,10 @@ TZT TLP281 4 CH 4-Channel Opto-isolator IC Module For Arduino Expansion Board Hi
 https://www.aliexpress.com/item/32951648130.html?spm=a2g0o.order_list.0.0.354418029ptywh
 
 - installed tendon slack sensors; but stronger springs probably needed:
--- https://www.instagram.com/p/CfT1iZyv8hZ/
--- https://www.instagram.com/p/CfW8Df5PNQN/
+
+   https://www.instagram.com/p/CfT1iZyv8hZ/
+
+   https://www.instagram.com/p/CfW8Df5PNQN/
 
 - A functional but pretty useful upgrade are the NEMA 17 brackets
 NEMA 17 Steppr Motor Accessories Plastic Bracket Support Mounting L Type Bracket
