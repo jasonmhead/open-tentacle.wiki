@@ -1,0 +1,24 @@
+Welcome to the open-tentacle wiki!
+
+# Current Status
+
+## 0.1.2.3 preview
+
+Things are in alpha stage but are progressing.
+
+- Instead of the standalone motor position sensor boards with 3D printed holders
+I found an integrated solution:
+MKS Stepper Motor Servo Stepping Controller SMT32 Step PCB Board Nema17 SERVO42C PCBA OLED CNC Closed Loop
+https://www.aliexpress.com/item/1005004149466760.html?spm=a2g0o.order_list.0.0.354418029ptywh
+
+- Driver connection boards
+Stepper Motor A4988/DRV8825 Driver Control Extension Shield Boards
+https://www.aliexpress.com/item/32641758432.html?spm=a2g0o.order_list.0.0.354418029ptywh
+
+- and will be working on integrating the Opto-isolator IC Modules so if the motors are powered up before the Arduino board the Arduino board doesn't get damaged. That happened to me I think and I had to swap out the Arduino.
+TZT TLP281 4 CH 4-Channel Opto-isolator IC Module For Arduino Expansion Board High And Low Level Optocoupler Isolation 4 Channel
+https://www.aliexpress.com/item/32951648130.html?spm=a2g0o.order_list.0.0.354418029ptywh
+
+- A functional but pretty useful upgrade are the NEMA 17 brackets
+NEMA 17 Steppr Motor Accessories Plastic Bracket Support Mounting L Type Bracket
+https://www.aliexpress.com/item/1005002788453321.html?spm=a2g0o.order_list.0.0.354418029ptywh
