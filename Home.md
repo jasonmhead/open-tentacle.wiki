@@ -6,6 +6,8 @@ Welcome to the open-tentacle wiki!
 
 Things are in alpha stage but are progressing.
 
+### Hardware
+
 - Instead of the standalone motor position sensor boards with 3D printed holders
 I found an integrated solution:
 MKS Stepper Motor Servo Stepping Controller SMT32 Step PCB Board Nema17 SERVO42C PCBA OLED CNC Closed Loop
@@ -28,6 +30,13 @@ https://www.aliexpress.com/item/32951648130.html?spm=a2g0o.order_list.0.0.354418
 - A functional but pretty useful upgrade are the NEMA 17 brackets
 NEMA 17 Steppr Motor Accessories Plastic Bracket Support Mounting L Type Bracket
 https://www.aliexpress.com/item/1005002788453321.html?spm=a2g0o.order_list.0.0.354418029ptywh
+
+
+### Software
+I have moved away from pyfirmata and have adapted some code directly written on the Arduino due to serial communication issues.
+I'll be thinking about and exploring JSON or ROS directly if feasible -- I'll see what custom driver code is needed.
+The motors move on command, but movement relationship between tendon and arm endpoint has not been established yet on the system.
+
 
 Image of the current setup:
 ![0 1 2 3_pre](https://user-images.githubusercontent.com/6140151/176640860-e7bf9754-9e0b-4ed6-ba1b-384f6baffa14.jpg)
