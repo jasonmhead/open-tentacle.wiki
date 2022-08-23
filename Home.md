@@ -2,6 +2,13 @@ Welcome to the open-tentacle wiki!
 
 # Current Status
 
+## 8/23/2022 update
+- Opto-isolation boards have been added to protect the Arduino board on start up
+- springs on the cable tension sensors have been replaced with rubber bands (more tension / easier)
+- Controller Arduino board now mounted on standoffs on a plastic base
+
+![0 1 2 3_pre](https://user-images.githubusercontent.com/6140151/186164200-5a2a6c7a-984e-409b-a5b0-81a7c4f09c1a.jpeg)
+
 ## 0.1.2.3 preview
 
 Things are in alpha stage but are progressing.
@@ -37,5 +44,5 @@ The motors move on command, but movement relationship between tendon and arm end
 
 
 Image of the current setup:
-![0 1 2 3_pre](https://user-images.githubusercontent.com/6140151/176640860-e7bf9754-9e0b-4ed6-ba1b-384f6baffa14.jpg)
+https://user-images.githubusercontent.com/6140151/176640860-e7bf9754-9e0b-4ed6-ba1b-384f6baffa14.jpg)
 
