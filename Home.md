@@ -7,6 +7,9 @@ Welcome to the open-tentacle wiki!
 - springs on the cable tension sensors have been replaced with rubber bands (more tension / easier)
 - Controller Arduino board now mounted on standoffs on a plastic base
 
+- TODO: circuit needed to detect open/closed connection for the cable tension switches that won't damage the Arduino
+
+
 ![0 1 2 3 4_pre](https://user-images.githubusercontent.com/6140151/186164200-5a2a6c7a-984e-409b-a5b0-81a7c4f09c1a.jpeg)
 
 ## 0.1.2.3 preview
