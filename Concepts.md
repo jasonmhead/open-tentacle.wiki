@@ -1,4 +1,4 @@
-# Concepts and ideas of the tentacle arm in use
+# Concepts / Ideas / Designs
 
 ![welding_1](https://user-images.githubusercontent.com/6140151/186167890-51245eda-d937-4590-93ff-1869197cebff.png)
 ![welding_2](https://user-images.githubusercontent.com/6140151/186167902-e404cf86-684b-4d8b-981f-d20602553649.png)
